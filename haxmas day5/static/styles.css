@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.content {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}   
+
+html { 
+    background-color: rgb(20, 73, 44); 
+} 
+
+h1{ 
+    color: white; 
+} 
+p{ 
+    color: white; 
+} 
+label{ 
+    color: white; 
+}
